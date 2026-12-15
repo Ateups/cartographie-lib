@@ -41,3 +41,8 @@ build/
 target/
 .idea/
 .mvn/
+
+*.class
+target/
+.idea/
+.mvn/
